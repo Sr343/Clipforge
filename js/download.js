@@ -1,0 +1,1 @@
+(()=>{const c=window.CLIPFORGE_PUBLIC,b=document.querySelector('#download');document.querySelector('#version').textContent=`Versión ${c.version} · ${c.size}`;document.querySelector('#sha').textContent=`SHA-256: ${c.sha256}`;if(c.downloadUrl&&c.downloadUrl!=='#'){b.href=c.downloadUrl;b.classList.remove('disabled');b.removeAttribute('aria-disabled')}})();
